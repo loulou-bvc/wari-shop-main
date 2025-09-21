@@ -1,0 +1,477 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="3e5eb8c1-b2c9-488b-92ba-1668d57b3bee" name="Changes" comment="fixer les fichier de migrations ( juste fix les erreurs au moment du refresh) puis lancer les seeder voir si tout fonctionne">
+      <change afterPath="$PROJECT_DIR$/public/images/file.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/images/globe.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/images/next.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/images/vercel.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/images/window.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/js/Components/Chatbot/ChatBot.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/js/Components/Chatbot/ChatBubble.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/js/Components/Chatbot/ChatWidget.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/js/Components/Chatbot/SuggestionsBar.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/js/Components/Chatbot/globals.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/js/api/chat/route.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resources/js/lib/groq.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.env" beforeDir="false" afterPath="$PROJECT_DIR$/.env" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/1," beforeDir="false" afterPath="$PROJECT_DIR$/app/Services/ChatIntentService.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/10," beforeDir="false" afterPath="$PROJECT_DIR$/resources/js/Components/AddressCard.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/100" beforeDir="false" afterPath="$PROJECT_DIR$/resources/js/Components/AddressForm.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/149.99," beforeDir="false" afterPath="$PROJECT_DIR$/resources/js/Pages/Account/Help.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/2," beforeDir="false" afterPath="$PROJECT_DIR$/resources/js/Pages/Account/OrderDetail.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/49.99," beforeDir="false" afterPath="$PROJECT_DIR$/resources/js/Pages/Account/Orders.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/50.01," beforeDir="false" afterPath="$PROJECT_DIR$/resources/js/Pages/Account/Returns.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chaise design," beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/EUR," beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Lampe LED," beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/TEST10," beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/[" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/Http/Controllers/InvoiceController.php" beforeDir="false" afterPath="$PROJECT_DIR$/app/Http/Controllers/InvoiceController.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/Http/Controllers/OrderController.php" beforeDir="false" afterPath="$PROJECT_DIR$/app/Http/Controllers/OrderController.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/Http/Controllers/StripeCartPaymentController.php" beforeDir="false" afterPath="$PROJECT_DIR$/app/Http/Controllers/StripeCartPaymentController.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/Jobs/ProcessOrderAfterPaymentJob.php" beforeDir="false" afterPath="$PROJECT_DIR$/app/Jobs/ProcessOrderAfterPaymentJob.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/Models/Payment.php" beforeDir="false" afterPath="$PROJECT_DIR$/app/Models/Payment.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/Services/ExternalInvoiceService.php" beforeDir="false" afterPath="$PROJECT_DIR$/app/Services/ExternalInvoiceService.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/Services/ExternalProductService.php" beforeDir="false" afterPath="$PROJECT_DIR$/app/Services/ExternalProductService.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/card," beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/composer.json" beforeDir="false" afterPath="$PROJECT_DIR$/composer.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/composer.lock" beforeDir="false" afterPath="$PROJECT_DIR$/composer.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/config/cors.php" beforeDir="false" afterPath="$PROJECT_DIR$/config/cors.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/jsconfig.json" beforeDir="false" afterPath="$PROJECT_DIR$/jsconfig.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/paid," beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/percentage," beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pi_test_123," beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/css/app.css" beforeDir="false" afterPath="$PROJECT_DIR$/resources/css/app.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/js/Components/Bestsellers.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/resources/js/Components/Bestsellers.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/js/Components/Footer.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/resources/js/Components/Footer.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/js/Components/Header.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/resources/js/Components/Header.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/js/Components/Toast.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/resources/js/Components/Toast.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/js/Layouts/AppLayout.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/resources/js/Layouts/AppLayout.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/js/Pages/Account/AddressesPage.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/resources/js/Pages/Account/AddressesPage.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/js/Pages/Checkout/PaymentPage.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/resources/js/Pages/Checkout/PaymentPage.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/js/Pages/Checkout/ShippingPage.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/resources/js/Pages/Checkout/ShippingPage.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/js/Pages/Home.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/resources/js/Pages/Home.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/js/app.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/resources/js/app.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/js/lib/axios.js" beforeDir="false" afterPath="$PROJECT_DIR$/resources/js/lib/axios.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/views/pdf/invoice.blade.php" beforeDir="false" afterPath="$PROJECT_DIR$/resources/views/pdf/invoice.blade.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/routes/api.php" beforeDir="false" afterPath="$PROJECT_DIR$/routes/api.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/routes/web.php" beforeDir="false" afterPath="$PROJECT_DIR$/routes/web.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/stripe," beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ComposerSettings" synchronizationState="SYNCHRONIZE">
+    <pharConfigPath>$PROJECT_DIR$/composer.json</pharConfigPath>
+    <execution>
+      <executable path="composer" />
+    </execution>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="UPDATE_TYPE" value="REBASE" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;loulou-bvc&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/teamBS91/wari-shop.git&quot;,
+    &quot;accountId&quot;: &quot;855ae42a-1482-4eb2-a84b-f0b86468d2c2&quot;
+  }
+}</component>
+  <component name="PhpWorkspaceProjectConfiguration" interpreter_name="/opt/homebrew/Cellar/php/8.4.6/bin/php">
+    <include_path>
+      <path value="$PROJECT_DIR$/vendor/psr/event-dispatcher" />
+      <path value="$PROJECT_DIR$/vendor/psr/http-message" />
+      <path value="$PROJECT_DIR$/vendor/psr/container" />
+      <path value="$PROJECT_DIR$/vendor/psr/http-client" />
+      <path value="$PROJECT_DIR$/vendor/psr/log" />
+      <path value="$PROJECT_DIR$/vendor/tightenco/ziggy" />
+      <path value="$PROJECT_DIR$/vendor/psr/simple-cache" />
+      <path value="$PROJECT_DIR$/vendor/psr/clock" />
+      <path value="$PROJECT_DIR$/vendor/psr/http-factory" />
+      <path value="$PROJECT_DIR$/vendor/psy/psysh" />
+      <path value="$PROJECT_DIR$/vendor/filp/whoops" />
+      <path value="$PROJECT_DIR$/vendor/voku/portable-ascii" />
+      <path value="$PROJECT_DIR$/vendor/brick/math" />
+      <path value="$PROJECT_DIR$/vendor/nette/utils" />
+      <path value="$PROJECT_DIR$/vendor/nette/schema" />
+      <path value="$PROJECT_DIR$/vendor/nikic/php-parser" />
+      <path value="$PROJECT_DIR$/vendor/league/mime-type-detection" />
+      <path value="$PROJECT_DIR$/vendor/league/flysystem-local" />
+      <path value="$PROJECT_DIR$/vendor/league/config" />
+      <path value="$PROJECT_DIR$/vendor/league/flysystem" />
+      <path value="$PROJECT_DIR$/vendor/league/uri-interfaces" />
+      <path value="$PROJECT_DIR$/vendor/league/uri" />
+      <path value="$PROJECT_DIR$/vendor/league/commonmark" />
+      <path value="$PROJECT_DIR$/vendor/nesbot/carbon" />
+      <path value="$PROJECT_DIR$/vendor/ramsey/collection" />
+      <path value="$PROJECT_DIR$/vendor/ramsey/uuid" />
+      <path value="$PROJECT_DIR$/vendor/staabm/side-effects-detector" />
+      <path value="$PROJECT_DIR$/vendor/vlucas/phpdotenv" />
+      <path value="$PROJECT_DIR$/vendor/dflydev/dot-access-data" />
+      <path value="$PROJECT_DIR$/vendor/egulias/email-validator" />
+      <path value="$PROJECT_DIR$/vendor/laravel/pint" />
+      <path value="$PROJECT_DIR$/vendor/laravel/tinker" />
+      <path value="$PROJECT_DIR$/vendor/laravel/framework" />
+      <path value="$PROJECT_DIR$/vendor/laravel/pail" />
+      <path value="$PROJECT_DIR$/vendor/laravel/serializable-closure" />
+      <path value="$PROJECT_DIR$/vendor/laravel/sail" />
+      <path value="$PROJECT_DIR$/vendor/laravel/prompts" />
+      <path value="$PROJECT_DIR$/vendor/mockery/mockery" />
+      <path value="$PROJECT_DIR$/vendor/monolog/monolog" />
+      <path value="$PROJECT_DIR$/vendor/myclabs/deep-copy" />
+      <path value="$PROJECT_DIR$/vendor/phar-io/manifest" />
+      <path value="$PROJECT_DIR$/vendor/phar-io/version" />
+      <path value="$PROJECT_DIR$/vendor/phpunit/php-timer" />
+      <path value="$PROJECT_DIR$/vendor/phpunit/phpunit" />
+      <path value="$PROJECT_DIR$/vendor/phpunit/php-text-template" />
+      <path value="$PROJECT_DIR$/vendor/phpunit/php-code-coverage" />
+      <path value="$PROJECT_DIR$/vendor/phpunit/php-invoker" />
+      <path value="$PROJECT_DIR$/vendor/phpunit/php-file-iterator" />
+      <path value="$PROJECT_DIR$/vendor/symfony/polyfill-php80" />
+      <path value="$PROJECT_DIR$/vendor/symfony/polyfill-ctype" />
+      <path value="$PROJECT_DIR$/vendor/symfony/translation" />
+      <path value="$PROJECT_DIR$/vendor/symfony/translation-contracts" />
+      <path value="$PROJECT_DIR$/vendor/symfony/uid" />
+      <path value="$PROJECT_DIR$/vendor/symfony/event-dispatcher" />
+      <path value="$PROJECT_DIR$/vendor/symfony/var-dumper" />
+      <path value="$PROJECT_DIR$/vendor/symfony/mailer" />
+      <path value="$PROJECT_DIR$/vendor/symfony/polyfill-intl-idn" />
+      <path value="$PROJECT_DIR$/vendor/symfony/polyfill-uuid" />
+      <path value="$PROJECT_DIR$/vendor/symfony/polyfill-intl-normalizer" />
+      <path value="$PROJECT_DIR$/vendor/symfony/css-selector" />
+      <path value="$PROJECT_DIR$/vendor/symfony/event-dispatcher-contracts" />
+      <path value="$PROJECT_DIR$/vendor/symfony/finder" />
+      <path value="$PROJECT_DIR$/vendor/symfony/polyfill-php83" />
+      <path value="$PROJECT_DIR$/vendor/symfony/http-kernel" />
+      <path value="$PROJECT_DIR$/vendor/symfony/yaml" />
+      <path value="$PROJECT_DIR$/vendor/symfony/mime" />
+      <path value="$PROJECT_DIR$/vendor/symfony/string" />
+      <path value="$PROJECT_DIR$/vendor/symfony/deprecation-contracts" />
+      <path value="$PROJECT_DIR$/vendor/symfony/routing" />
+      <path value="$PROJECT_DIR$/vendor/symfony/service-contracts" />
+      <path value="$PROJECT_DIR$/vendor/symfony/http-foundation" />
+      <path value="$PROJECT_DIR$/vendor/symfony/error-handler" />
+      <path value="$PROJECT_DIR$/vendor/symfony/clock" />
+      <path value="$PROJECT_DIR$/vendor/symfony/process" />
+      <path value="$PROJECT_DIR$/vendor/symfony/console" />
+      <path value="$PROJECT_DIR$/vendor/symfony/polyfill-mbstring" />
+      <path value="$PROJECT_DIR$/vendor/symfony/polyfill-intl-grapheme" />
+      <path value="$PROJECT_DIR$/vendor/theseer/tokenizer" />
+      <path value="$PROJECT_DIR$/vendor/doctrine/lexer" />
+      <path value="$PROJECT_DIR$/vendor/doctrine/inflector" />
+      <path value="$PROJECT_DIR$/vendor/fakerphp/faker" />
+      <path value="$PROJECT_DIR$/vendor/hamcrest/hamcrest-php" />
+      <path value="$PROJECT_DIR$/vendor/carbonphp/carbon-doctrine-types" />
+      <path value="$PROJECT_DIR$/vendor/fruitcake/php-cors" />
+      <path value="$PROJECT_DIR$/vendor/phpoption/phpoption" />
+      <path value="$PROJECT_DIR$/vendor/ralouphie/getallheaders" />
+      <path value="$PROJECT_DIR$/vendor/sebastian/comparator" />
+      <path value="$PROJECT_DIR$/vendor/sebastian/global-state" />
+      <path value="$PROJECT_DIR$/vendor/sebastian/object-enumerator" />
+      <path value="$PROJECT_DIR$/vendor/sebastian/object-reflector" />
+      <path value="$PROJECT_DIR$/vendor/sebastian/complexity" />
+      <path value="$PROJECT_DIR$/vendor/sebastian/code-unit-reverse-lookup" />
+      <path value="$PROJECT_DIR$/vendor/sebastian/diff" />
+      <path value="$PROJECT_DIR$/vendor/sebastian/recursion-context" />
+      <path value="$PROJECT_DIR$/vendor/sebastian/lines-of-code" />
+      <path value="$PROJECT_DIR$/vendor/sebastian/type" />
+      <path value="$PROJECT_DIR$/vendor/sebastian/version" />
+      <path value="$PROJECT_DIR$/vendor/sebastian/cli-parser" />
+      <path value="$PROJECT_DIR$/vendor/sebastian/code-unit" />
+      <path value="$PROJECT_DIR$/vendor/sebastian/environment" />
+      <path value="$PROJECT_DIR$/vendor/sebastian/exporter" />
+      <path value="$PROJECT_DIR$/vendor/webmozart/assert" />
+      <path value="$PROJECT_DIR$/vendor/guzzlehttp/uri-template" />
+      <path value="$PROJECT_DIR$/vendor/guzzlehttp/promises" />
+      <path value="$PROJECT_DIR$/vendor/guzzlehttp/psr7" />
+      <path value="$PROJECT_DIR$/vendor/guzzlehttp/guzzle" />
+      <path value="$PROJECT_DIR$/vendor/nunomaduro/termwind" />
+      <path value="$PROJECT_DIR$/vendor/nunomaduro/collision" />
+      <path value="$PROJECT_DIR$/vendor/inertiajs/inertia-laravel" />
+      <path value="$PROJECT_DIR$/vendor/tijsverkoyen/css-to-inline-styles" />
+      <path value="$PROJECT_DIR$/vendor/dragonmantank/cron-expression" />
+      <path value="$PROJECT_DIR$/vendor/graham-campbell/result-type" />
+      <path value="$PROJECT_DIR$/vendor/composer" />
+      <path value="$PROJECT_DIR$/vendor/laravel/sanctum" />
+      <path value="$PROJECT_DIR$/vendor/laravel/breeze" />
+      <path value="$PROJECT_DIR$/vendor/stripe/stripe-php" />
+      <path value="$PROJECT_DIR$/vendor/barryvdh/laravel-dompdf" />
+      <path value="$PROJECT_DIR$/vendor/masterminds/html5" />
+      <path value="$PROJECT_DIR$/vendor/dompdf/php-svg-lib" />
+      <path value="$PROJECT_DIR$/vendor/dompdf/dompdf" />
+      <path value="$PROJECT_DIR$/vendor/dompdf/php-font-lib" />
+      <path value="$PROJECT_DIR$/vendor/sabberworm/php-css-parser" />
+    </include_path>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="2vzVrFC9IpbNbTgP2bGcMVStJAD" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "PHPUnit.Main.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "/Users/loulou/Downloads/wari-shop-main",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "project.propVCSSupport.DirectoryMappings",
+    "ts.external.directory.path": "/snap/phpstorm/491/plugins/javascript-plugin/jsLanguageServicesImpl/external",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/public/images" />
+      <recent name="$PROJECT_DIR$/resources/js/lib" />
+      <recent name="$PROJECT_DIR$/resources/js/api/chat" />
+      <recent name="$PROJECT_DIR$/resources/js/Components/Chatbot" />
+      <recent name="$PROJECT_DIR$/database/seeders" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/public/sounds" />
+      <recent name="$PROJECT_DIR$/resources/js/Pages/Cart" />
+      <recent name="$PROJECT_DIR$/resources/js/Contexts" />
+      <recent name="$PROJECT_DIR$/resources/js/Components" />
+      <recent name="$PROJECT_DIR$/resources/js/Pages/Checkout" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="Main" type="PHPUnitRunConfigurationType" factoryName="PHPUnit">
+      <TestRunner configuration_file="$PROJECT_DIR$/phpunit.xml" scope="XML" use_alternative_configuration_file="true" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-09060db00ec0-JavaScript-PS-251.28293.47" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="3e5eb8c1-b2c9-488b-92ba-1668d57b3bee" name="Changes" comment="" />
+      <created>1745148086254</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1745148086254</updated>
+      <workItem from="1745148087379" duration="17352000" />
+      <workItem from="1745234798192" duration="108390000" />
+      <workItem from="1745690583088" duration="5387000" />
+      <workItem from="1745697794040" duration="23171000" />
+      <workItem from="1745919895993" duration="457000" />
+      <workItem from="1745920360314" duration="743000" />
+      <workItem from="1745921448696" duration="79000" />
+      <workItem from="1745926348876" duration="642000" />
+      <workItem from="1745927035376" duration="30000" />
+      <workItem from="1745927084160" duration="16000" />
+      <workItem from="1745927503376" duration="63000" />
+      <workItem from="1745928287967" duration="278000" />
+      <workItem from="1745697794040" duration="42603000" />
+      <workItem from="1746099307200" duration="1036000" />
+      <workItem from="1746100632398" duration="613000" />
+      <workItem from="1746106516585" duration="21000" />
+      <workItem from="1746184365415" duration="224000" />
+      <workItem from="1746300611658" duration="254000" />
+      <workItem from="1746520322964" duration="149000" />
+      <workItem from="1746520596117" duration="1287000" />
+      <workItem from="1746521901444" duration="40623000" />
+      <workItem from="1746604645766" duration="51312000" />
+      <workItem from="1747211592453" duration="4505000" />
+      <workItem from="1747909315956" duration="10473000" />
+      <workItem from="1748258836299" duration="45804000" />
+      <workItem from="1751895575913" duration="5407000" />
+      <workItem from="1758472592639" duration="4000" />
+    </task>
+    <task id="LOCAL-00001" summary="change">
+      <option name="closed" value="true" />
+      <created>1745152812881</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1745152812881</updated>
+    </task>
+    <task id="LOCAL-00002" summary="change">
+      <option name="closed" value="true" />
+      <created>1745154635729</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1745154635729</updated>
+    </task>
+    <task id="LOCAL-00003" summary="change">
+      <option name="closed" value="true" />
+      <created>1745154809420</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1745154809420</updated>
+    </task>
+    <task id="LOCAL-00004" summary="change">
+      <option name="closed" value="true" />
+      <created>1745155225048</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1745155225048</updated>
+    </task>
+    <task id="LOCAL-00005" summary="change">
+      <option name="closed" value="true" />
+      <created>1745155251687</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1745155251687</updated>
+    </task>
+    <task id="LOCAL-00006" summary="change">
+      <option name="closed" value="true" />
+      <created>1745161941216</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1745161941216</updated>
+    </task>
+    <task id="LOCAL-00007" summary="change">
+      <option name="closed" value="true" />
+      <created>1745162008153</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1745162008153</updated>
+    </task>
+    <task id="LOCAL-00008" summary="change">
+      <option name="closed" value="true" />
+      <created>1745162840272</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1745162840272</updated>
+    </task>
+    <task id="LOCAL-00009" summary="change">
+      <option name="closed" value="true" />
+      <created>1745163020187</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1745163020187</updated>
+    </task>
+    <task id="LOCAL-00010" summary="change">
+      <option name="closed" value="true" />
+      <created>1745163126313</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1745163126313</updated>
+    </task>
+    <task id="LOCAL-00011" summary="change">
+      <option name="closed" value="true" />
+      <created>1745164075808</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1745164075808</updated>
+    </task>
+    <task id="LOCAL-00012" summary="change">
+      <option name="closed" value="true" />
+      <created>1745239158210</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1745239158210</updated>
+    </task>
+    <task id="LOCAL-00013" summary="change">
+      <option name="closed" value="true" />
+      <created>1745327176740</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1745327176740</updated>
+    </task>
+    <task id="LOCAL-00014" summary="change">
+      <option name="closed" value="true" />
+      <created>1745334135326</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1745334135326</updated>
+    </task>
+    <task id="LOCAL-00015" summary="change">
+      <option name="closed" value="true" />
+      <created>1745334402806</created>
+      <option name="number" value="00015" />
+      <option name="presentableId" value="LOCAL-00015" />
+      <option name="project" value="LOCAL" />
+      <updated>1745334402806</updated>
+    </task>
+    <task id="LOCAL-00016" summary="fixer les fichier de migrations ( juste fix les erreurs au moment du refresh) puis lancer les seeder voir si tout fonctionne">
+      <option name="closed" value="true" />
+      <created>1745438070960</created>
+      <option name="number" value="00016" />
+      <option name="presentableId" value="LOCAL-00016" />
+      <option name="project" value="LOCAL" />
+      <updated>1745438070960</updated>
+    </task>
+    <task id="LOCAL-00017" summary="fixer les fichier de migrations ( juste fix les erreurs au moment du refresh) puis lancer les seeder voir si tout fonctionne">
+      <option name="closed" value="true" />
+      <created>1746033470703</created>
+      <option name="number" value="00017" />
+      <option name="presentableId" value="LOCAL-00017" />
+      <option name="project" value="LOCAL" />
+      <updated>1746033470703</updated>
+    </task>
+    <option name="localTasksCounter" value="18" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="change" />
+    <MESSAGE value="fixer les fichier de migrations ( juste fix les erreurs au moment du refresh) puis lancer les seeder voir si tout fonctionne" />
+    <option name="LAST_COMMIT_MESSAGE" value="fixer les fichier de migrations ( juste fix les erreurs au moment du refresh) puis lancer les seeder voir si tout fonctionne" />
+  </component>
+</project>
